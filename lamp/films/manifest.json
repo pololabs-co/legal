@@ -1,0 +1,5 @@
+{"films":[
+ {"situation":"hard_conversation","passageRef":"James 1:19-20","spokenRef":"James 1:19","speaker":"James","file":"james.mp4"},
+ {"situation":"worry","passageRef":"1 Peter 5:7","speaker":"Peter","file":"peter.mp4"},
+ {"situation":"something_good","passageRef":"Luke 1:46-47","speaker":"Mary","file":"mary.mp4"}
+]}
